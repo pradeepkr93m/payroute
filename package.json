@@ -1,7 +1,7 @@
 {
   "name": "payroute",
   "version": "0.1.0",
-  "description": "Payment orchestration API: one API over Stripe, Adyen and Checkout.com with rule-based routing and safe failover.",
+  "description": "PayRoute: Smart Payment Orchestration & Routing Engine",
   "private": true,
   "type": "module",
   "license": "MIT",

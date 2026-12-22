@@ -1,4 +1,4 @@
-# PayRoute
+# PayRoute: Smart Payment Orchestration & Routing Engine
 
 **A payment orchestration API in TypeScript: one API over Stripe, Adyen and Checkout.com, with rule-based routing, failover that never double-charges, idempotency keys, and webhook reconciliation.**
 

@@ -57,7 +57,7 @@ export function App() {
     <div className="page">
       <header className="header">
         <div>
-          <h1>PayRoute</h1>
+          <h1>PayRoute: Smart Payment Orchestration &amp; Routing Engine</h1>
           <p className="muted">Routing decisions and PSP health, refreshed every 3 seconds</p>
         </div>
         <button className="primary" onClick={sendDemo} disabled={busy}>
