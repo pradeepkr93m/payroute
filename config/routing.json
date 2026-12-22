@@ -1,0 +1,25 @@
+{
+  "rules": [
+    {
+      "name": "High-value GBP to Checkout.com",
+      "when": { "currencies": ["GBP"], "minAmount": 100000 },
+      "route": ["checkout", "adyen"]
+    },
+    {
+      "name": "EUR to Adyen",
+      "when": { "currencies": ["EUR"] },
+      "route": ["adyen", "checkout", "stripe"]
+    },
+    {
+      "name": "European cards to Adyen",
+      "when": { "binCountries": ["DE", "FR", "NL", "GB"] },
+      "route": ["adyen", "stripe", "checkout"]
+    },
+    {
+      "name": "US cards to Stripe",
+      "when": { "binCountries": ["US"] },
+      "route": ["stripe", "checkout", "adyen"]
+    }
+  ],
+  "defaultRoute": ["stripe", "adyen", "checkout"]
+}
